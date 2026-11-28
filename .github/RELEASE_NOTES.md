@@ -1,13 +1,9 @@
-**OZPanorama {VERSION}** - update notice.
+**OZPanorama {VERSION}** - support the project.
 
 ### New
-- **Update notice**: when it opens, OZPanorama checks GitHub for a newer version. If there is one, a notice in the side panel shows it, with "See what's new" (opens the version's page) and "Not now" (hides it for that version). Nothing is downloaded or installed by itself.
-- **What is sent**: one request to GitHub's public API asking for the list of versions. No data about you, your PC or your rig. Without internet nothing is shown and nothing fails.
-- **Turn it off**: untick "Check for updates when opening" in the side panel.
+- **"Support OZPanorama"** button in the side panel: opens the author's [Ko-fi](https://ko-fi.com/optimuszuka) page in your browser. OZPanorama stays free; donating is optional and needs no account. The app never handles payments: everything happens on Ko-fi.
 
-Versions 0.1.8 and earlier don't have the notice: install this one to be told about the next ones.
-
-Everything from 0.1.8 is still here: two monitors in ETS2, ATS and MSFS 2024, game artwork, Le Mans Ultimate tested. See [known limitations](https://github.com/OptimusZuka/OZPanorama/blob/main/docs/LIMITATIONS.md).
+Also in 0.1.9 and 0.1.8: update notice (can be turned off), two monitors in ETS2, ATS and MSFS 2024, game artwork, Le Mans Ultimate tested. See [known limitations](https://github.com/OptimusZuka/OZPanorama/blob/main/docs/LIMITATIONS.md).
 
 ### Downloads
 - **OZPanorama_Setup_{VERSION}.exe** - installer (English, Português, Español, Français), for your user only, no administrator rights. Uninstalling never deletes the backups in `Documents\OZPanorama\backups`.

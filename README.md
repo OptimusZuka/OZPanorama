@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/Windows-11-FFCC00?labelColor=111111" alt="Windows 11">
   <img src="https://img.shields.io/badge/languages-EN%20%7C%20PT%20%7C%20ES%20%7C%20FR-FFCC00?labelColor=111111" alt="languages">
   <img src="https://img.shields.io/badge/price-free-FFCC00?labelColor=111111" alt="free">
+  <a href="https://ko-fi.com/optimuszuka"><img src="https://img.shields.io/badge/support-Ko--fi-FFCC00?logo=kofi&logoColor=white&labelColor=111111" alt="Support on Ko-fi"></a>
 </p>
 
 <p align="center">
@@ -89,7 +90,7 @@ use **Report a problem** in the app.
 - If the file changes between the preview and the write (by the game or another program), nothing is written.
 - **Windows is only changed when you press Turn Surround on/off.** The app asks you to confirm and, with no answer in 20 s, puts back the previous setup. Resolution and the rest stay as they are.
 - The only internet access is the **update check**: when the app opens, it asks GitHub's public API for the latest version number (no data about you or your rig). If there is a newer one, a notice in the side panel opens its Releases page; nothing is downloaded or installed by itself. You can turn it off with "Check for updates when opening".
-- "Report a problem" only opens GitHub with a text you have read and can edit.
+- "Report a problem" only opens GitHub with a text you have read and can edit. "Support OZPanorama" only opens the Ko-fi page in your browser.
 
 ## Windows SmartScreen and antivirus
 
@@ -110,6 +111,13 @@ English, Português (Brasil), Español and Français. The app picks the Windows 
 
 - `build.cmd` builds `OZPanorama.exe` and `OZPanorama.Tests.exe` with the C# compiler that comes with Windows (.NET Framework 4.x). `build.cmd test` runs the tests of the write core.
 - Interface and calculation tests: see [tests/README.md](tests/README.md).
+
+---
+
+## Support the project
+
+OZPanorama is free and stays free. If it saved you hours of setup, you can support its development (and the
+OptimusZuka videos) on **[Ko-fi](https://ko-fi.com/optimuszuka)**. No account is needed to donate.
 
 ---
 

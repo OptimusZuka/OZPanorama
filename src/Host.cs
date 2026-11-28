@@ -383,6 +383,7 @@ namespace OZPanorama
         // Uma instância por uso: os pedidos correm em paralelo e o JavaScriptSerializer não é garantidamente thread-safe.
         JavaScriptSerializer json { get { return new JavaScriptSerializer { MaxJsonLength = 4 * 1024 * 1024 }; } }
         public const string IssuesUrl = "https://github.com/OptimusZuka/OZPanorama/issues/new";
+        public const string DonateUrl = "https://ko-fi.com/optimuszuka";
 
         public void Start()
         {
@@ -587,6 +588,12 @@ namespace OZPanorama
                 if (text.Length > 6000) text = text.Substring(0, 6000) + "\n…(cortado; cole o resto à mão)";
                 var url = IssuesUrl + "?labels=beta&title=" + Uri.EscapeDataString(title) + "&body=" + Uri.EscapeDataString(text);
                 Process.Start(new ProcessStartInfo(url) { UseShellExecute = true });
+                Send(c, 200, new Dictionary<string, object> { { "ok", true } }); return;
+            }
+            if (method == "POST" && path == "/api/open-donate")
+            {
+                // Página de donativos do autor, fixa no programa (nunca um endereço vindo da interface). O pagamento é todo no Ko-fi.
+                Process.Start(new ProcessStartInfo(DonateUrl) { UseShellExecute = true });
                 Send(c, 200, new Dictionary<string, object> { { "ok", true } }); return;
             }
             if (method == "GET" && path == "/api/update") { Send(c, 200, Updates.Check(json)); return; }

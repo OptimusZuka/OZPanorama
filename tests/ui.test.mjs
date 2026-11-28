@@ -405,6 +405,13 @@ test("Atualizações: sem versão nova não aparece nada; desligado não pergunt
   assert.equal(await page.isChecked("#updChk"), false);
 });
 
+test("Apoiar: o botão pede ao programa para abrir a página fixa, sem mandar endereço", async () => {
+  const { srv, page } = await app();
+  await page.waitForTimeout(300); await page.click("#donate"); await page.waitForTimeout(200);
+  assert.equal(srv.state.openedDonate, 1);
+  assert.deepEqual(srv.requests.find((r) => r.path === "/api/open-donate").body, {});
+});
+
 test("Le Mans Ultimate: vistas ajustadas ao modelo do jogo e enviadas ao servidor", async () => {
   const { srv, page } = await app();
   await page.click("#presetZuka"); await step2(page, "lmu");

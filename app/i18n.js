@@ -1419,6 +1419,18 @@ export const ROWS = [
 "Sans Surround · 3 fenêtres"
 ],
   [
+"Support OZPanorama",
+"Apoiar o OZPanorama",
+"Apoyar OZPanorama",
+"Soutenir OZPanorama"
+],
+  [
+"OZPanorama is free. If it helped you, you can buy the author a coffee on Ko-fi.",
+"O OZPanorama é gratuito. Se ele te ajudou, você pode pagar um café ao autor no Ko-fi.",
+"OZPanorama es gratuito. Si te ayudó, puedes invitar a un café al autor en Ko-fi.",
+"OZPanorama est gratuit. S'il vous a aidé, vous pouvez offrir un café à l'auteur sur Ko-fi."
+],
+  [
 "New version",
 "Versão nova",
 "Nueva versión",

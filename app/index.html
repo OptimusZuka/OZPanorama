@@ -43,6 +43,9 @@
   .sidebox.upd .row { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
   .sidebox.upd .btn { min-height: 36px; padding: 6px 12px; font-size: 14px; }
   label.check.upchk { font-size: 13px; color: var(--muted); }
+  .btn.ghost.donate { border-color: var(--accent); color: var(--accent); }
+  .btn.ghost.donate:hover { background: var(--accent); color: #0b0b0c; }
+  .donnote { font-size: 12px; margin: -6px 0 0; color: var(--muted); }
   label.check.upchk input { width: 16px; height: 16px; }
   select, input[type=number], input[type=text], textarea { background: var(--bg); color: var(--ink); border: 1px solid var(--line2); border-radius: 10px; font: 500 16px var(--body); }
   select { min-height: 42px; padding: 0 10px; width: 100%; }
@@ -159,6 +162,8 @@
       <label class="check appOnly upchk"><input type="checkbox" id="updChk"><span data-t="Check for updates when opening"></span></label>
       <div class="sidebox"><h4 data-t="In this Beta"></h4><span data-t="OZPanorama only changes Windows when you press Turn Surround on or off, and it asks you to confirm."></span>
         <div id="screensNow" class="note" style="margin-top:6px"></div></div>
+      <button type="button" class="btn ghost donate" id="donate"><span aria-hidden="true">&#9829;&#xFE0E;</span> <span data-t="Support OZPanorama"></span></button>
+      <p class="note donnote" data-t="OZPanorama is free. If it helped you, you can buy the author a coffee on Ko-fi."></p>
       <button type="button" class="btn ghost appOnly" id="quit" data-t="Close OZPanorama"></button>
     </div>
   </aside>
@@ -1174,6 +1179,11 @@ $("updChk").addEventListener("change", (e) => {
 $("updOpen").addEventListener("click", async () => { try { await API("/api/open-release", {}); } catch {} });
 $("updLater").addEventListener("click", () => { try { localStorage.setItem("ozp.updates.skip", updInfo.latest); } catch {} renderUpdate(); });
 $("updChk").checked = updOn();
+// Donativo: no programa o servidor abre a página fixa; na página de demonstração abre-se diretamente.
+$("donate").addEventListener("click", async () => {
+  if (appInfo) { try { await API("/api/open-donate", {}); return; } catch {} }
+  window.open("https://ko-fi.com/optimuszuka", "_blank", "noopener");
+});
 
 refreshInfo().then(() => {
   let hasRig = false; try { hasRig = !!localStorage.getItem("ozp.rig"); } catch {}
