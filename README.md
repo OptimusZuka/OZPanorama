@@ -18,10 +18,11 @@
   <a href="https://ko-fi.com/optimuszuka"><b>☕ Support on Ko-fi</b></a>
 </p>
 
-<table align="center"><tr>
-  <td><a href="https://ko-fi.com/optimuszuka"><img src="docs/images/apoiar.png" alt="OptimusZuka with a coffee" width="72"></a></td>
-  <td>OZPanorama is <b>free</b>. If it saved you hours of setup,<br><a href="https://ko-fi.com/optimuszuka"><b>buy the author a coffee on Ko-fi</b></a> · PayPal or card, no account needed.</td>
-</tr></table>
+<p align="center">
+  <a href="https://ko-fi.com/optimuszuka"><img src="docs/images/apoiar.png" alt="OptimusZuka with a coffee" width="72"></a><br>
+  OZPanorama is <b>free</b>. If it saved you hours of setup, <a href="https://ko-fi.com/optimuszuka"><b>buy the author a coffee on Ko-fi</b></a>.<br>
+  <sub>PayPal or card · no account needed</sub>
+</p>
 
 ---
 
