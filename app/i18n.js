@@ -1419,6 +1419,12 @@ export const ROWS = [
 "Sans Surround · 3 fenêtres"
 ],
   [
+"PayPal or card · no account needed",
+"PayPal ou cartão · sem precisar de conta",
+"PayPal o tarjeta · sin necesidad de cuenta",
+"PayPal ou carte · sans compte"
+],
+  [
 "Support OZPanorama",
 "Apoiar o OZPanorama",
 "Apoyar OZPanorama",
