@@ -468,6 +468,7 @@ namespace OZPanorama
                 SendRaw(c, "text/html; charset=utf-8", Encoding.UTF8.GetBytes(html)); return;
             }
             if (method == "GET" && (path == "/engine.js" || path == "/i18n.js")) { SendRaw(c, "text/javascript; charset=utf-8", Encoding.UTF8.GetBytes(Resource(path.Substring(1)))); return; }
+            if (method == "GET" && path == "/assets/apoiar.png") { var b = ResourceBytes("apoiar.png"); if (b != null) { SendRaw(c, "image/png", b); return; } }
             if (method == "GET" && path == "/assets/icone.png") { var b = ResourceBytes("icone.png"); if (b != null) { SendRaw(c, "image/png", b); return; } }
             if (method == "GET" && path.StartsWith("/assets/jogos/"))
             {

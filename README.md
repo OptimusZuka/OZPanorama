@@ -116,6 +116,8 @@ English, Português (Brasil), Español and Français. The app picks the Windows 
 
 ## Support the project
 
+<p align="center"><a href="https://ko-fi.com/optimuszuka"><img src="docs/images/apoiar.png" alt="OptimusZuka with a coffee" width="120"></a></p>
+
 OZPanorama is free and stays free. If it saved you hours of setup, you can support its development (and the
 OptimusZuka videos) on **[Ko-fi](https://ko-fi.com/optimuszuka)**. No account is needed to donate.
 
