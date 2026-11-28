@@ -14,8 +14,14 @@
 <p align="center">
   <a href="../../releases"><b>⬇ Download the Beta</b></a> ·
   <a href="docs/LIMITATIONS.md">Known limitations</a> ·
-  <a href="../../issues/new/choose">Report a problem</a>
+  <a href="../../issues/new/choose">Report a problem</a> ·
+  <a href="https://ko-fi.com/optimuszuka"><b>☕ Support on Ko-fi</b></a>
 </p>
+
+<table align="center"><tr>
+  <td><a href="https://ko-fi.com/optimuszuka"><img src="docs/images/apoiar.png" alt="OptimusZuka with a coffee" width="72"></a></td>
+  <td>OZPanorama is <b>free</b>. If it saved you hours of setup,<br><a href="https://ko-fi.com/optimuszuka"><b>buy the author a coffee on Ko-fi</b></a> · PayPal or card, no account needed.</td>
+</tr></table>
 
 ---
 
@@ -115,8 +121,6 @@ English, Português (Brasil), Español and Français. The app picks the Windows 
 ---
 
 ## Support the project
-
-<p align="center"><a href="https://ko-fi.com/optimuszuka"><img src="docs/images/apoiar.png" alt="OptimusZuka with a coffee" width="120"></a></p>
 
 OZPanorama is free and stays free. If it saved you hours of setup, you can support its development (and the
 OptimusZuka videos) on **[Ko-fi](https://ko-fi.com/optimuszuka)**. No account is needed to donate.
